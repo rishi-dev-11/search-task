@@ -1,0 +1,217 @@
+/* ==============================
+   Main Application
+============================== */
+
+.container {
+  width: min(100% - 32px, 900px);
+  margin: 40px auto;
+}
+
+/* ==============================
+   Page Header
+============================== */
+
+.page-header {
+  margin-bottom: 25px;
+}
+
+.page-header h1 {
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #92929f;
+}
+
+/* ==============================
+   Search Bar
+============================== */
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 15px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #646cff;
+}
+
+.search-box button,
+.details-header button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ==============================
+   Search Results
+============================== */
+
+.results-section h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.user-card {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #444;
+  border-radius: 7px;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.user-card:hover {
+  border-color: #646cff;
+  background: rgba(100, 108, 255, 0.1);
+}
+
+/* ==============================
+   Status and Error Messages
+============================== */
+
+.status {
+  color: #92929f;
+}
+
+.error {
+  color: #ef4444;
+}
+
+/* ==============================
+   Selected User Details
+============================== */
+
+.details-section {
+  margin-top: 35px;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.details-header h2 {
+  margin: 0 0 5px;
+}
+
+.details-header p {
+  margin: 0;
+  color: #92929f;
+}
+
+/* ==============================
+   JSON-Style Details Container
+============================== */
+
+.user-details {
+  width: 100%;
+  padding: 20px;
+  margin-top: 15px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #19191f;
+  overflow-x: auto;
+}
+
+/* Vertical property list */
+.data-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Individual property row */
+.data-row {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 15px;
+  padding: 11px 5px;
+  border-bottom: 1px solid #303039;
+  align-items: start;
+}
+
+.data-row:last-child {
+  border-bottom: none;
+}
+
+/* Property name */
+.data-key {
+  color: #a5a5b5;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Property value */
+.data-value {
+  min-width: 0;
+  color: #e5e5eb;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Nested objects */
+.data-value > .data-list {
+  padding-left: 12px;
+  border-left: 2px solid #444;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+
+@media (max-width: 600px) {
+  .container {
+    margin: 25px auto;
+  }
+
+  .page-header h1 {
+    font-size: 26px;
+  }
+
+  .details-header h2 {
+    font-size: 18px;
+  }
+
+  .user-details {
+    padding: 12px;
+  }
+
+  .data-row {
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 10px;
+    padding: 10px 3px;
+  }
+
+  .data-key,
+  .data-value {
+    font-size: 13px;
+  }
+}
